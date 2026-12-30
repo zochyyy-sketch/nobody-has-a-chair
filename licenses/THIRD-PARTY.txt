@@ -1,0 +1,25 @@
+Nobody Has a Chair: work by others inside this page
+
+Three.js 0.188.0
+  Copyright (c) 2010-2026 three.js authors. MIT License. Text: three.txt
+  https://threejs.org
+
+Rapier 0.21.0 (@dimforge/rapier3d-compat, JavaScript and WebAssembly)
+  By Dimforge. Apache License 2.0. Text: rapier-apache-2.0.txt. Used unchanged.
+  https://rapier.rs
+
+meshoptimizer decoder (comes with Three.js)
+  Copyright (c) 2016-2026 Arseny Kapoulkine. MIT License. Text: meshoptimizer.txt
+  https://github.com/zeux/meshoptimizer
+
+Inter (typeface)
+  Copyright 2016 The Inter Project Authors. SIL Open Font License 1.1. Text: inter-ofl-1.1.txt
+  Changed: only the characters this page needs were kept.
+  https://github.com/rsms/inter
+
+3D models: chick, duckling, cuckoo, platypus, crocodile, hen
+  Created with Meshy, https://www.meshy.ai
+  Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+  Changed: reduced, smoothed and painted by code; cuckoo, platypus and crocodile also bent by code. No endorsement by Meshy is implied.
+
+Blender was used to make the other models. It is not part of this page.
